@@ -1,6 +1,6 @@
 import './polyfills';
 
-import { enableProdMode, importProvidersFrom } from '@angular/core';
+import { enableProdMode, importProvidersFrom, provideZoneChangeDetection } from '@angular/core';
 import { provideRouter, UrlSegment, withComponentInputBinding } from '@angular/router';
 import { withInterceptorsFromDi, provideHttpClient } from '@angular/common/http';
 import { FormsModule } from '@angular/forms';
@@ -17,15 +17,13 @@ import { DownloadComponent } from './app/download/download.component';
 import { ProjekteComponent } from './app/projekte/projekte.component';
 import { HomeComponent } from './app/home/home.component';
 
-import { provideMarkdown } from 'ngx-markdown';
-
 if (environment.production) {
     enableProdMode();
 }
 
 bootstrapApplication(AppComponent, {
     providers: [
-        provideMarkdown(),
+        provideZoneChangeDetection(),
         importProvidersFrom(BrowserModule, FormsModule),
         CookieConsentSubmit,
         provideHttpClient(withInterceptorsFromDi()),

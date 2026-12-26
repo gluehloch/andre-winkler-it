@@ -17,14 +17,14 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/animations": "19.0.3",
-    "@angular/common": "19.0.3",
-    "@angular/compiler": "19.0.3",
-    "@angular/core": "19.0.3",
-    "@angular/forms": "19.0.3",
-    "@angular/platform-browser": "19.0.3",
-    "@angular/platform-browser-dynamic": "19.0.3",
-    "@angular/router": "19.0.3",
+    "@angular/animations": "22.3.4",
+    "@angular/common": "22.3.4",
+    "@angular/compiler": "22.3.4",
+    "@angular/core": "22.3.4",
+    "@angular/forms": "22.3.4",
+    "@angular/platform-browser": "22.3.4",
+    "@angular/platform-browser-dynamic": "22.3.4",
+    "@angular/router": "22.3.4",
     "@popperjs/core": "^2.11.8",
     "acorn": "^6.4.2",
     "andrewinklerit": "file:",
@@ -43,9 +43,9 @@
     "tslint": "~6.1.0"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^19.0.4",
-    "@angular/cli": "^19.0.4",
-    "@angular/compiler-cli": "19.0.3",
+    "@angular-devkit/build-angular": "22.3.2",
+    "@angular/cli": "22.3.2",
+    "@angular/compiler-cli": "22.3.4",
     "@types/jasmine": "3.5.7",
     "@types/jquery": "^3.5.5",
     "@types/lodash": "^4.14.168",
@@ -71,7 +71,7 @@
     "protractor": "~7.0.0",
     "ts-node": "8.6.2",
     "tslib": "^2.6.2",
-    "typescript": "5.6.3",
+    "typescript": "6.0.3",
     "zone.js": "0.15.0"
   }
 }
